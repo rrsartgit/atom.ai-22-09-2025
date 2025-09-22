@@ -1,0 +1,5 @@
+{
+  "name": "AI Legal Document Analyzer",
+  "description": "An AI-powered platform for analyzing legal documents and generating personalized responses. Upload your document, provide context, and our AI will suggest and create the necessary legal letters for you.",
+  "requestFramePermissions": []
+}
